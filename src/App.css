@@ -1,20 +1,13 @@
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
-body{background:#0f172a;color:white}
-.app{display:flex}
-.sidebar{width:230px;height:100vh;position:fixed;background:#111827;padding:28px;border-right:1px solid #333}
-.sidebar h1{font-size:32px;margin-bottom:40px;background:linear-gradient(45deg,#feda75,#d62976,#962fbf);-webkit-background-clip:text;color:transparent}
-.sidebar p{font-size:18px;margin:24px 0;cursor:pointer}
-.main{margin-left:230px;padding:35px;width:calc(100% - 230px);max-width:1050px}
-.main h2{font-size:42px;margin-bottom:25px}
-.stories{display:flex;gap:22px;margin-bottom:30px}
-.story{text-align:center;font-size:13px}
-.ring{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font-size:26px;font-weight:bold;background:#1f2937;border:3px solid #d62976;margin-bottom:7px}
-.post{background:#111827;border:1px solid #333;border-radius:18px;padding:18px;margin-bottom:35px}
-.post img{width:100%;height:480px;object-fit:cover;border-radius:14px;margin:14px 0}
-.title{font-size:26px;margin-bottom:18px}
-.products{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.card{background:#111827;border:1px solid #333;border-radius:16px;overflow:hidden}
-.card img{width:100%;height:190px;object-fit:cover}
-.card h4,.card p{padding:10px 14px 0}
-.card p{color:#f472b6;font-weight:bold}
-button{margin:14px;width:calc(100% - 28px);padding:11px;border:0;border-radius:10px;color:white;font-weight:bold;background:linear-gradient(45deg,#fa7e1e,#d62976,#962fbf);cursor:pointer}
+*{margin:0;font-family:Arial;box-sizing:border-box}
+body{background:#fff7ed}
+header{background:#111;color:#fff;padding:18px;display:flex;justify-content:space-between}
+.hero{background:linear-gradient(135deg,#ff416c,#ff4b2b);color:#fff;text-align:center;padding:70px 20px}
+.hero h2{font-size:45px;margin-bottom:10px}
+button{background:#111;color:#fff;border:0;padding:12px 25px;border-radius:25px;cursor:pointer;margin-top:15px}
+.title{text-align:center;margin:35px;font-size:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;padding:20px;max-width:1200px;margin:auto}
+.card{background:#fff;padding:15px;border-radius:18px;box-shadow:0 5px 20px #0002;text-align:center}
+.card img{width:100%;height:230px;object-fit:cover;border-radius:12px}
+.card span{color:#ff416c;font-weight:bold}
+.card h3{margin:10px}.card b{font-size:20px;display:block}
+footer{background:#111;color:#fff;text-align:center;padding:25px;margin-top:30px}
